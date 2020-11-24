@@ -1,2 +1,2 @@
 Welcome to the mall wiki!
-![](https://img-blog.csdnimg.cn/20201118192526155.png)
+**# [博文地址](https://blog.csdn.net/buchengbugui/article/details/109511356)**
